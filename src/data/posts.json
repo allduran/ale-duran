@@ -1,0 +1,10 @@
+[
+  {
+    "slug": "unit-testing-plugins-fakexrmeasy",
+    "badge": "DESARROLLO · PL-400",
+    "date": "Abr 2026",
+    "readTime": "6 min lectura",
+    "title": "Unit Testing en Plugins de Dataverse: Deja de subir y rezar",
+    "excerpt": "Por qué el bucle compilar → subir → rezar destruye tu productividad y cómo FakeXrmEasy lo rompe."
+  }
+]

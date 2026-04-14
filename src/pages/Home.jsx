@@ -1,30 +1,7 @@
 import { Link } from 'react-router-dom'
 import Navbar from '../components/Navbar'
+import posts from '../data/posts.json'
 import './Home.css'
-
-const FEATURED_POSTS = [
-  {
-    slug: 'aprobaciones-produccion',
-    badge: 'POWER AUTOMATE',
-    date: 'Abr 2025',
-    title: 'Aprobaciones que no fallan en producción',
-    excerpt: 'Por qué encadenar 20 flows es una trampa, y cómo resolverlo con un plugin en C#.',
-  },
-  {
-    slug: 'calculo-precios-d365',
-    badge: 'DYNAMICS 365',
-    date: 'Mar 2025',
-    title: 'Cálculo de precios sin JavaScript en el formulario',
-    excerpt: 'La solución cutre existe. La solución pro usa Business Rules + Plugin pipeline.',
-  },
-  {
-    slug: 'integracion-legacy',
-    badge: 'AZURE',
-    date: 'Feb 2025',
-    title: 'Integrar D365 con sistemas legacy sin morir en el intento',
-    excerpt: 'Service Bus, retry policies y por qué el Dataverse connector de Logic Apps te va a decepcionar.',
-  },
-]
 
 export default function Home() {
   return (
@@ -40,7 +17,7 @@ export default function Home() {
         </p>
       </section>
       <div className="posts-grid">
-        {FEATURED_POSTS.map((post) => (
+        {posts.map((post) => (
           <Link to={`/blog/${post.slug}`} key={post.slug} className="post-card">
             <div>
               <div className="post-meta">

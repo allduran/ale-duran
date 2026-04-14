@@ -1,6 +1,11 @@
+/* --- CABECERA DEL POST --- */
 .post-header {
   background: var(--navy);
-  padding: 48px 32px 40px;
+  padding: 80px 32px 60px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 .post-header-tag {
@@ -14,39 +19,78 @@
 
 .post-header h1 {
   font-family: 'Playfair Display', serif;
-  font-size: 34px;
+  font-size: 38px;
   color: var(--cream);
   line-height: 1.2;
-  max-width: 600px;
-  margin-bottom: 12px;
+  max-width: 800px;
+  margin: 0 auto 20px;
 }
 
 .post-header-meta {
-  font-size: 12px;
+  font-size: 13px;
   color: rgba(240, 237, 232, 0.6);
 }
 
+/* --- CUERPO DEL POST --- */
 .post-body {
-  padding: 40px 32px;
-  max-width: 680px;
+  padding: 60px 32px;
+  max-width: 740px;
+  margin: 0 auto;
+  text-align: left;
 }
 
-.post-section {
-  margin-bottom: 36px;
+.post-body p,
+.post-body li {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #2a3a55;
+  margin-bottom: 16px;
 }
 
+/* --- INLINE CODE --- */
+.post-body :not(pre) > code {
+  background: rgba(27, 46, 94, 0.08);
+  color: #d97706;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.88em;
+  font-weight: 600;
+}
+
+/* --- BLOQUES DE CÓDIGO --- */
+.post-body pre {
+  background: #1a263e !important;
+  border-left: 4px solid var(--amber);
+  margin: 40px 0 !important;
+  padding: 24px !important;
+  border-radius: 4px !important;
+  overflow-x: auto;
+  /* NO white-space: pre-wrap — dejamos que react-syntax-highlighter maneje el scroll */
+}
+
+.post-body pre code {
+  font-family: 'IBM Plex Mono', monospace !important;
+  font-size: 13px !important;
+  color: #e6eef9 !important;
+  background: transparent !important;
+  padding: 0 !important;
+  white-space: pre; /* preservar indentación real */
+}
+
+/* --- PILLS DE SECCIÓN (h2 con PROBLEMA / CUTRE / PRO) --- */
 .section-label {
   display: flex;
-  align-items: center;
-  gap: 10px;
-  margin-bottom: 14px;
+  justify-content: center;
+  margin: 64px 0 32px 0;
 }
 
 .pill {
   font-family: 'IBM Plex Mono', monospace;
-  font-size: 10px;
-  padding: 4px 10px;
-  letter-spacing: 1px;
+  font-size: 11px;
+  padding: 5px 14px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
 }
 
 .pill--problema {
@@ -64,26 +108,38 @@
   color: var(--amber);
 }
 
-.post-section p {
-  font-size: 15px;
-  line-height: 1.65;
-  color: #2a3a55;
+.pill--default {
+  background: rgba(27, 46, 94, 0.08);
+  color: var(--navy);
 }
 
-.code-block {
-  background: var(--navy);
-  padding: 16px 20px;
-  margin-top: 16px;
-  font-family: 'IBM Plex Mono', monospace;
-  font-size: 13px;
-  color: var(--amber);
-  line-height: 1.6;
-  border-left: 3px solid var(--amber);
-  overflow-x: auto;
-  white-space: pre;
+/* --- H3 (subtítulos dentro de secciones) --- */
+.post-body h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  color: var(--navy);
+  margin-top: 40px;
+  margin-bottom: 12px;
+}
+
+/* --- H2 genéricos (CONCLUSIÓN, etc.) — NO son pills --- */
+.post-body h2.plain-heading {
+  font-family: 'Playfair Display', serif;
+  font-size: 26px;
+  color: var(--navy);
+  margin-top: 64px;
+  margin-bottom: 16px;
+  text-align: center;
 }
 
 .post-not-found {
   padding: 48px 32px;
   color: var(--steel);
+}
+
+.loading {
+  padding: 48px 32px;
+  color: var(--steel);
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 13px;
 }

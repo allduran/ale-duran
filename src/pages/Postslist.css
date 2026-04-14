@@ -1,5 +1,9 @@
 .list-header {
-  padding: 32px 32px 16px;
+  padding: 60px 32px 40px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 .list-tag {
@@ -15,56 +19,14 @@
   width: 48px;
   height: 4px;
   background: var(--amber);
-  margin-bottom: 4px;
 }
 
-/* Reutiliza las clases de Home.css (posts-grid, post-card, badge, etc.)
-   Si prefieres no duplicar, mueve esas clases a un shared.css e impórtalo en ambos */
 .posts-grid {
-  display: grid;
-  gap: 1px;
-  background: rgba(27, 46, 94, 0.1);
+  max-width: 900px;
+  margin: 0 auto;
 }
 
 .post-card {
-  background: var(--cream);
-  padding: 28px 32px;
-  display: grid;
-  grid-template-columns: 1fr auto;
-  gap: 16px;
-  align-items: start;
-  text-decoration: none;
-  transition: background 0.15s;
+  text-align: left;
+  border-bottom: 1px solid rgba(27, 46, 94, 0.05);
 }
-
-.post-card:hover { background: #e8e4de; }
-
-.post-meta {
-  display: flex;
-  gap: 12px;
-  align-items: center;
-  margin-bottom: 10px;
-}
-
-.badge {
-  font-family: 'IBM Plex Mono', monospace;
-  font-size: 10px;
-  background: var(--navy);
-  color: var(--amber);
-  padding: 3px 8px;
-  letter-spacing: 1px;
-}
-
-.post-date { font-size: 12px; color: var(--steel); }
-
-.post-card h2 {
-  font-family: 'Playfair Display', serif;
-  font-size: 20px;
-  color: var(--navy);
-  line-height: 1.3;
-  margin-bottom: 8px;
-}
-
-.post-card p { font-size: 13px; color: var(--steel); line-height: 1.5; }
-
-.arrow { font-size: 20px; color: var(--amber); margin-top: 4px; }
