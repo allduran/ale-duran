@@ -1,0 +1,103 @@
+.hero {
+  padding: 64px 32px 48px;
+  border-bottom: 1px solid rgba(27, 46, 94, 0.15);
+}
+
+.hero-tag {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 11px;
+  color: var(--steel);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.amber-bar {
+  width: 48px;
+  height: 4px;
+  background: var(--amber);
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 42px;
+  line-height: 1.15;
+  color: var(--navy);
+  max-width: 560px;
+  margin-bottom: 16px;
+}
+
+.hero h1 em {
+  color: var(--steel);
+  font-style: normal;
+}
+
+.hero p {
+  font-size: 15px;
+  color: var(--steel);
+  max-width: 480px;
+  line-height: 1.6;
+}
+
+.posts-grid {
+  display: grid;
+  gap: 1px;
+  background: rgba(27, 46, 94, 0.1);
+}
+
+.post-card {
+  background: var(--cream);
+  padding: 28px 32px;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 16px;
+  align-items: start;
+  text-decoration: none;
+  transition: background 0.15s;
+}
+
+.post-card:hover {
+  background: #e8e4de;
+}
+
+.post-meta {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.badge {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 10px;
+  background: var(--navy);
+  color: var(--amber);
+  padding: 3px 8px;
+  letter-spacing: 1px;
+}
+
+.post-date {
+  font-size: 12px;
+  color: var(--steel);
+}
+
+.post-card h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  color: var(--navy);
+  line-height: 1.3;
+  margin-bottom: 8px;
+}
+
+.post-card p {
+  font-size: 13px;
+  color: var(--steel);
+  line-height: 1.5;
+}
+
+.arrow {
+  font-size: 20px;
+  color: var(--amber);
+  margin-top: 4px;
+}

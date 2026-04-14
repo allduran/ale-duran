@@ -1,0 +1,36 @@
+.navbar {
+  background: var(--navy);
+  padding: 16px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar .logo {
+  font-family: 'Playfair Display', serif;
+  color: var(--cream);
+  font-size: 20px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.navbar .logo span {
+  color: var(--amber);
+}
+
+.nav-links {
+  display: flex;
+  gap: 24px;
+}
+
+.nav-links a {
+  color: var(--cream);
+  font-size: 13px;
+  text-decoration: none;
+  opacity: 0.8;
+  transition: opacity 0.15s;
+}
+
+.nav-links a:hover {
+  opacity: 1;
+}

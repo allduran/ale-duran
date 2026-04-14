@@ -1,0 +1,89 @@
+.post-header {
+  background: var(--navy);
+  padding: 48px 32px 40px;
+}
+
+.post-header-tag {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 10px;
+  color: var(--amber);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.post-header h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 34px;
+  color: var(--cream);
+  line-height: 1.2;
+  max-width: 600px;
+  margin-bottom: 12px;
+}
+
+.post-header-meta {
+  font-size: 12px;
+  color: rgba(240, 237, 232, 0.6);
+}
+
+.post-body {
+  padding: 40px 32px;
+  max-width: 680px;
+}
+
+.post-section {
+  margin-bottom: 36px;
+}
+
+.section-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.pill {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 10px;
+  padding: 4px 10px;
+  letter-spacing: 1px;
+}
+
+.pill--problema {
+  background: rgba(79, 122, 138, 0.15);
+  color: var(--steel);
+}
+
+.pill--cutre {
+  background: rgba(251, 187, 74, 0.2);
+  color: #a07000;
+}
+
+.pill--pro {
+  background: var(--navy);
+  color: var(--amber);
+}
+
+.post-section p {
+  font-size: 15px;
+  line-height: 1.65;
+  color: #2a3a55;
+}
+
+.code-block {
+  background: var(--navy);
+  padding: 16px 20px;
+  margin-top: 16px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 13px;
+  color: var(--amber);
+  line-height: 1.6;
+  border-left: 3px solid var(--amber);
+  overflow-x: auto;
+  white-space: pre;
+}
+
+.post-not-found {
+  padding: 48px 32px;
+  color: var(--steel);
+}
